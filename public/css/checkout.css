@@ -1,0 +1,14 @@
+.stripe-input {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: white;
+}
+
+.stripe-input.StripeElement--focus {
+    border-color: #6366f1;
+}
+
+.stripe-input.StripeElement--invalid {
+    border-color: #ef4444;
+}

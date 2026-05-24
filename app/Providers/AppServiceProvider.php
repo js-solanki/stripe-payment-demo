@@ -2,6 +2,8 @@
 
 namespace App\Providers;
 
+use App\Repositories\Contracts\RazorpayPaymentRepositoryInterface;
+use App\Repositories\Eloquent\EloquentRazorpayPaymentRepository;
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\ServiceProvider;
 
@@ -13,6 +15,10 @@ class AppServiceProvider extends ServiceProvider
     public function register(): void
     {
         //
+          $this->app->bind(
+            RazorpayPaymentRepositoryInterface::class,
+            EloquentRazorpayPaymentRepository::class
+        );
     }
 
     /**
